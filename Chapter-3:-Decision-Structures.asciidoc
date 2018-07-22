@@ -1,8 +1,8 @@
 ## Chapter 3: Decision Structures
 
 #### Logical operators
-&&       AND
+&&          AND
 
-||       OR
+||          OR
 
-!        NOT
+!           NOT
